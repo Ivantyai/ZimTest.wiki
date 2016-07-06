@@ -1,0 +1,86 @@
+= AsciiDoc in AsciiDocFX
+
+:doctype: book
+:encoding: utf-8
+
+Summary 
+
+
+include::anotherpage.adoc[]
+
+include::cheatsheet.adoc[]
+
+
+'''
+
+== Main Page (h2)
+
+=== Main Page (h3)
+
+==== Main Page (h4)
+
+====== Main Page (h5)
+
+'''
+
+
+_italic phrase_
+
+__i__talic le__tt__ers
+
+*bold phrase*
+
+**b**old le**tt**ers
+
+*_bold italic phrase_*
+
+**__b__**old italic le**__tt__**ers
+
+`monospace phrase` and le``tt``ers
+
+`_monospace italic phrase_` and le``__tt__``ers
+
+`*monospace bold phrase*` and le``**tt**``ers
+
+`*_monospace bold italic phrase_*` and le``**__tt__**``ers
+
+
+[underline]#Underline#
+
+[line-through]#StrikeThrougth#
+
+http:///github.com[external link (github.com)]
+
+'''
+
+= Formatting and list
+
+* *Bulleted list*
+* [line-through]#_Bulleted list_#
+* [underline]#Bulleted list#
+
+= Inner list
+
+1. Numbered list
+* inner list
+* inner list
+2. Numbered list
+* inner list
+
+= Relative Image
+
+image::images/uncommitted-changes-1.png[]
+
+= Table
+
+
+.Table title
+[width="100%",options="header,footer"]
+|====================
+| 0 | 0 | 0 | 0 | 0 
+| 0 | 0 | 0 | 0 | 0 
+| 0 | 0 | 0 | 0 | 0 
+|====================
+
+
+
