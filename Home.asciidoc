@@ -786,19 +786,16 @@ link="{img}/font/640-screen2.gif"]
 // Use attribute to shorten urls
 :img: raw/master/images
 First home
-image:images/icons/home.png[]
-, second home
-image:{img}/icons/home.png[Alt text]
-.
+image:images/icons/home.png[home.png]
+
 
 .Block image
-image::{img}/icons/home.png[]
 image::images/icons/home.png[Alt text]
 
 .Thumbnail linked to full image
-image:{img}/font/640-screen2.gif[
+image:images/font/640-screen2.gif[
 "My screenshot",width=128,
-link="{img}/font/640-screen2.gif"]
+link="imaqes/font/640-screen2.gif"]
 
 ++++
 </td></tr>
@@ -1448,7 +1445,3 @@ Back-to-back with previous interval.
 ++++
 
 link:https://github.com/Ivantyai/ZimTest/wiki/another[another page]
-
-Image from github edit mode
-
-image::images/icons/home.png[home.png]
