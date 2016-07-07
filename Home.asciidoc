@@ -1,3 +1,16 @@
+
+....
+// image:images/icons/home.png[home icon]
+....
+image:images/icons/home.png[home icon]
+
+....
+// image::images/icons/home.png[home icon]
+....
+image::images/icons/home.png[home icon]
+
+link:https://github.com/Ivantyai/ZimTest/wiki/imagePageByAsciiDocFX[imagePage]
+
 Asciidoc cheatsheet for GitHub Wiki
 ===================================
 :toc:
@@ -1283,7 +1296,7 @@ Last continuation.
 --
     .. lower alpha
   . number
-
+= 
 ++++
 </td></tr>
 ++++
@@ -1446,14 +1459,3 @@ Back-to-back with previous interval.
 
 link:https://github.com/Ivantyai/ZimTest/wiki/another[another page]
 
-....
-// image:images/icons/home.png[home icon]
-....
-image:images/icons/home.png[home icon]
-
-....
-// image::images/icons/home.png[home icon]
-....
-image::images/icons/home.png[home icon]
-
-link:https://github.com/Ivantyai/ZimTest/wiki/imagePageByAsciiDocFX[imagePage]
