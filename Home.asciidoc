@@ -786,14 +786,14 @@ link="{img}/font/640-screen2.gif"]
 // Use attribute to shorten urls
 :img: raw/master/images
 First home
-image:{img}/icons/home.png[]
+image:images/icons/home.png[]
 , second home
 image:{img}/icons/home.png[Alt text]
 .
 
 .Block image
 image::{img}/icons/home.png[]
-image::{img}/icons/home.png[Alt text]
+image::images/icons/home.png[Alt text]
 
 .Thumbnail linked to full image
 image:{img}/font/640-screen2.gif[
@@ -1447,4 +1447,4 @@ Back-to-back with previous interval.
 </table>
 ++++
 
-link:another.asciidoc[another page]
+link:https://github.com/Ivantyai/ZimTest/wiki/another[another page]
