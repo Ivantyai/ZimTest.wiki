@@ -12,6 +12,10 @@ link:https://github.com/Ivantyai/ZimTest/wiki/imagePageByAsciiDocFX[imagePage]
 
 Asciidoc cheatsheet for GitHub Wiki
 ===================================
+:toc:
+:toc-placement: preamble
+:toclevels: 1
+:Some attr: Some value
 
 
 // Need some preamble to get TOC:
