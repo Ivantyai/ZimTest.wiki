@@ -783,9 +783,9 @@ link="{img}/font/640-screen2.gif"]
 </td><td class=cheatsheet-render>
 ++++
 
-// Use attribute to shorten urls
-:img: raw/master/images
 First home
+image::images/icons/home.png[home icon]
+
 image:images/icons/home.png[home.png]
 
 
