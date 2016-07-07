@@ -1445,3 +1445,13 @@ Back-to-back with previous interval.
 ++++
 
 link:https://github.com/Ivantyai/ZimTest/wiki/another[another page]
+
+....
+// image:images/icons/home.png[home icon]
+....
+image:images/icons/home.png[home icon]
+
+....
+// image::images/icons/home.png[home icon]
+....
+image:images/icons/home.png[home icon]
